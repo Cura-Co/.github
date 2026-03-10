@@ -4,7 +4,7 @@
 
 CURA is a specialist AI and workflow automation consultancy helping small and mid-sized businesses (SMEs) save time and money. We embed AI into everyday work — removing admin, replacing manual processes, and delivering measurable ROI within weeks, not months.
 
-🌐 [cura-co.com](https://www.cura-co.com) | 📧 [hello@cura-co.com](mailto:hello@cura-co.com)
+🌐 [cura-co.com](https://www.cura-co.com) 
 
 ---
 
